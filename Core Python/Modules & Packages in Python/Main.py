@@ -1,0 +1,3 @@
+import Package
+
+Package.function()

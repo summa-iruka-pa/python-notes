@@ -1,0 +1,2 @@
+Hi the file is accessed and written. 
+This is the append text to the file.
